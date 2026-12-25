@@ -1,0 +1,11 @@
+{
+  "name": "Covenant of Shadows — Online Mafia",
+  "description": "Real-time multiplayer social deduction Mafia game moderated by an automated God arbiter, featuring secret Killer & Healer night phases, private team channels, and WebRTC video/voice chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
